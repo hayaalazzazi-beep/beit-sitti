@@ -1,0 +1,67 @@
+====================================================================
+PROJECT CREDITS & ASSET LICENSES
+Project Name: [بيت ستي ]
+Student Name: هيا محمود العزازي س
+University: University College of Science and Technology (UCST)
+Course / Supervisor: [الحقيقة الافتراضية / دكتور علي سمير ]
+====================================================================
+
+This document lists all images, textures, skyboxes, AI-generated 
+artworks, and audio files used in this 3D environment/game project, 
+along with their sources and usage licenses.
+
+--------------------------------------------------------------------
+1. IMAGES, TEXTURES & SKYBOXES (الصور والخامات والسماء)
+--------------------------------------------------------------------
+1. Plaster / Stucco Wall Texture (خامة الجدار الطيني/الرملي)
+   - Source: Pexels / Magnific AI
+   - License: Free to use (Pexels License / AI Generated Asset)
+
+2. Maroon Geometric Carpet / Fabric Pattern (نقش السجادة أو القماش الأحمر)
+   - Source: Pexels / Magnific AI
+   - License: Free to use (Pexels License / AI Generated Asset)
+
+3. Clear Sky & Horizon Equirectangular Skybox (صورة السماء والأفق 360)
+   - Source: Pexels / Magnific AI
+   - License: Free to use (Pexels License / AI Generated Asset)
+
+4. Beige Ceramic Floor Tiles Texture (خامة بلاط الأرضية البيج)
+   - Source: Pexels / Magnific AI
+   - License: Free to use (Pexels License / AI Generated Asset)
+
+5. Stacked Natural Stone Brick Wall Texture (خامة الجدار الحجري)
+   - Source: Pexels (https://www.pexels.com)
+   - License: Pexels License (Free for personal and commercial use, no attribution required)
+
+6. Traditional Palestinian Tatreez Pattern (نقش التطريز الفلسطيني التراثي)
+   - Source: Pexels / Magnific AI
+   - License: Free to use (Pexels License / AI Generated Asset)
+
+7. Islamic / Moroccan Zellige Mosaic Tile Pattern (زخرفة الفسيفساء الإسلامية)
+   - Source: Pexels / Magnific AI
+   - License: Free to use (Pexels License / AI Generated Asset)
+
+8. Wooden Planks Texture (خامة الألواح الخشبية)
+   - Source: Pexels / Magnific AI
+   - License: Free to use (Pexels License / AI Generated Asset)
+
+--------------------------------------------------------------------
+2. AI-GENERATED WALL ART & PAINTINGS (اللوحات الجدارية بالذكاء الاصطناعي)
+--------------------------------------------------------------------
+- Asset Description: Custom Wall Art / Decorative Paintings (لوحات فنية جدارية مخصصة للمشهد)
+- Tool / Source: AI Image Generation Tool (Magnific AI / Custom Prompting by Student)
+- License: AI-Generated Content (Created specifically for this academic project; free for educational and non-commercial use)
+
+--------------------------------------------------------------------
+3. AUDIO & SOUND EFFECTS (المؤثرات الصوتية والموسيقى)
+--------------------------------------------------------------------
+1. Birds Ambience Sound Effect (صوت عصافير وخلفية طبيعية)
+   - Source: Pixabay (https://pixabay.com/sound-effects/)
+   - License: Pixabay Content License (Royalty-Free, free for commercial and non-commercial use)
+
+2. Arabic Oud Music Loop (موسيقى عود عربية)
+   - Source: Pixabay (https://pixabay.com/music/)
+   - License: Pixabay Content License (Royalty-Free, free for commercial and non-commercial use)
+
+--------------------------------------------------------------------
+
